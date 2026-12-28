@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="Sreedarsh T M, Geospatial Analyst. Animation of a satellite scanning the Earth.">
+<img src="./assets/banner.svg" width="100%" alt="Sreedarsh T M, Geospatial Analyst. Animation of a satellite scanning the Earth.">
 
 <p align="center">
 <a href="https://sreedarsh.vercel.app"><img src="./assets/link-portfolio.svg" alt="Portfolio" height="38"></a>
@@ -14,15 +14,15 @@ I turn satellite imagery and terrain data into maps and models for agriculture, 
 
 <table>
 <tr>
-<td><img src="./assets/tile-burned.svg" alt="Burned area mapped on a satellite image grid" width="130"></td>
+<td width="158"><img src="./assets/tile-burned.svg" alt="Burned area mapped on a satellite image grid" width="130"></td>
 <td><b>Burned area extraction</b><br>Built a Google Earth Engine pipeline to export Sentinel-2 and Landsat 8/9 imagery for 453 grids across India, and a labeled dataset for training deep learning models, during my internship at NRSC, ISRO.</td>
 </tr>
 <tr>
-<td><img src="./assets/tile-landslide.svg" alt="Hill slopes coloured by landslide susceptibility" width="130"></td>
+<td width="158"><img src="./assets/tile-landslide.svg" alt="Hill slopes coloured by landslide susceptibility" width="130"></td>
 <td><b>Landslide susceptibility</b><br>Mapped landslide risk around Kodaikanal using bivariate analysis and machine learning.</td>
 </tr>
 <tr>
-<td><img src="./assets/tile-coast.svg" alt="Coastline coloured by vulnerability" width="130"></td>
+<td width="158"><img src="./assets/tile-coast.svg" alt="Coastline coloured by vulnerability" width="130"></td>
 <td><b>Coastal vulnerability</b><br>Analyzed coastal change and vulnerability indices for Kasaragod and Kannur.</td>
 </tr>
 </table>
@@ -31,11 +31,11 @@ I turn satellite imagery and terrain data into maps and models for agriculture, 
 
 <table>
 <tr>
-<td><img src="./assets/tile-satsure.svg" alt="" width="64"></td>
+<td width="92"><img src="./assets/tile-satsure.svg" alt="" width="64"></td>
 <td><b>Geospatial Analyst, SatSure</b><br>July 2026 – present · Bengaluru, India</td>
 </tr>
 <tr>
-<td><img src="./assets/tile-nrsc.svg" alt="" width="64"></td>
+<td width="92"><img src="./assets/tile-nrsc.svg" alt="" width="64"></td>
 <td><b>Project Intern, National Remote Sensing Centre, ISRO</b><br>January – June 2025 · Hyderabad, India</td>
 </tr>
 </table>
@@ -44,7 +44,7 @@ I turn satellite imagery and terrain data into maps and models for agriculture, 
 
 <table>
 <tr>
-<td><img src="./assets/tile-book.svg" alt="" width="64"></td>
+<td width="92"><img src="./assets/tile-book.svg" alt="" width="64"></td>
 <td><b>Prioritization of Flood Susceptibility Zones Using MCDM Techniques, TOPSIS, and the CF Model in the Manjalar Watershed: A Part of the Vaigai Basin, South India</b><br>S. P. Dhanabalan, R. Jegankumar, V. Sindhuja, K. Prakash, T. M. Sreedarsh<br>Book chapter, CRC Press (Taylor &amp; Francis) · <a href="https://doi.org/10.1201/9781003533511-16">doi.org/10.1201/9781003533511-16</a></td>
 </tr>
 </table>
